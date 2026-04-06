@@ -71,8 +71,3 @@ EEG Eye State dataset UCI
 
 
 
----
-
-## 👩‍💻 Author
-
-Neha Sonkar
